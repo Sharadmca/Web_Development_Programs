@@ -1,0 +1,145 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #243047;
+    background: #f5f7fb;
+    line-height: 1.6;
+}
+
+.site-header {
+    background: #172554;
+}
+
+.navbar {
+    max-width: 1050px;
+    margin: auto;
+    padding: 18px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand, .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a:hover {
+    color: #93c5fd;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    color: white;
+    background: linear-gradient(120deg, #1e3a8a, #2563eb);
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin: 5px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 6px;
+    padding: 11px 18px;
+    background: #f59e0b;
+    color: #172554;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #fbbf24;
+    transform: translateY(-2px);
+}
+
+.section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 24px;
+}
+
+.section h2 {
+    text-align: center;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    padding: 24px;
+    background: white;
+    border: 1px solid #dbe3f0;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px #17255412;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #17255420;
+}
+
+.contact form {
+    max-width: 520px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #b8c4d8;
+    border-radius: 6px;
+    font: inherit;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #172554;
+    color: white;
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
